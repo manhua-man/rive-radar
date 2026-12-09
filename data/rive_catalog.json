@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-11-16T10:59:39Z",
+  "generated_at_utc": "2026-12-09T15:52:00Z",
   "proxy": "http://127.0.0.1:17890",
   "summary": {
-    "total_hosts": 50,
-    "alive_hosts": 50,
-    "hosts_with_file_riv": 49,
+    "total_hosts": 51,
+    "alive_hosts": 48,
+    "hosts_with_file_riv": 46,
     "bundled_apps": 49,
     "bundled_at_utc": "2026-11-11T02:17:16Z",
     "unique_disk_bytes": 964583814,
@@ -15,8 +15,9 @@
       "source": "rive_to_root",
       "url": "https://rive.to/",
       "status": 200,
-      "result_count": 1,
+      "result_count": 2,
       "hosts": [
+        "player.rive.to",
         "rive-city-cr4bhd.rive.to"
       ],
       "error": null
@@ -25,7 +26,7 @@
       "source": "urlscan.io",
       "url": "https://urlscan.io/api/v1/search/?q=domain:rive.to&size=100",
       "status": 200,
-      "result_count": 0,
+      "result_count": 1,
       "hosts": [],
       "error": null
     },
@@ -33,7 +34,7 @@
       "source": "wayback_cdx",
       "url": "https://web.archive.org/cdx/search/cdx?url=*.rive.to/*&output=json&collapse=urlkey",
       "status": 200,
-      "result_count": 1128,
+      "result_count": 1138,
       "hosts": [
         "after-hours-dead-letter-office-tmcak3.rive.to",
         "batiment-c-qc5rzb.rive.to",
@@ -69,6 +70,7 @@
         "orbit-u12bvr.rive.to",
         "peony-bank-79vap3.rive.to",
         "phonos-vrstir.rive.to",
+        "player.rive.to",
         "prove-youre-human-i0ijdu.rive.to",
         "seance-la-medium-zi8hpf.rive.to",
         "start-halloween-odgwnd.rive.to",
@@ -137,12 +139,10 @@
     {
       "source": "crt_sh",
       "url": "https://crt.sh/?q=%25.rive.to&output=json",
-      "status": 200,
-      "result_count": 2,
-      "hosts": [
-        "uat.rive.to"
-      ],
-      "error": null
+      "status": null,
+      "result_count": 0,
+      "hosts": [],
+      "error": "HTTP Error 404: Not Found"
     }
   ],
   "hosts": [
@@ -431,43 +431,18 @@
       "alive": true,
       "http_status": 200,
       "title": "leaf-blower",
-      "runtime_version": "webgl2@2.50.0",
-      "data_src": "/file.riv",
+      "runtime_version": "2.55.1",
+      "data_src": "/file.riv?br",
       "file_riv_status": 200,
-      "file_riv_bytes": 18156186,
-      "file_riv_etag": "\"058c51fffda484d20019cfa163e2e2ff\"",
-      "poster_webp_status": 404,
-      "poster_webp_bytes": null,
+      "file_riv_bytes": 18217159,
+      "file_riv_etag": "\"650f5293edd3a58b2d4da54e3eee0125\"",
+      "poster_webp_status": 200,
+      "poster_webp_bytes": 78766,
       "coop": "same-origin",
       "coep": "require-corp",
       "error": null,
       "bundled": true,
       "bundle_dir": "rive.site/leaf-blower-i475um",
-      "has_embed": false,
-      "has_poster": false
-    },
-    {
-      "host": "unlit-tqra9g.rive.to",
-      "slug": "unlit-tqra9g",
-      "url": "https://unlit-tqra9g.rive.to/",
-      "sources": [
-        "wayback_cdx"
-      ],
-      "alive": true,
-      "http_status": 200,
-      "title": "unlit",
-      "runtime_version": "webgl2@2.50.0",
-      "data_src": "/file.riv",
-      "file_riv_status": 200,
-      "file_riv_bytes": 16406151,
-      "file_riv_etag": "\"38cfe8da30fe5440617001d343aa8de2\"",
-      "poster_webp_status": 404,
-      "poster_webp_bytes": null,
-      "coop": "same-origin",
-      "coep": "require-corp",
-      "error": null,
-      "bundled": true,
-      "bundle_dir": "rive.site/unlit-tqra9g",
       "has_embed": false,
       "has_poster": false
     },
@@ -568,31 +543,6 @@
       "error": null,
       "bundled": true,
       "bundle_dir": "rive.site/batiment-c-qc5rzb",
-      "has_embed": false,
-      "has_poster": false
-    },
-    {
-      "host": "haunted-ship-yo6fxr.rive.to",
-      "slug": "haunted-ship-yo6fxr",
-      "url": "https://haunted-ship-yo6fxr.rive.to/",
-      "sources": [
-        "wayback_cdx"
-      ],
-      "alive": true,
-      "http_status": 200,
-      "title": "haunted-ship",
-      "runtime_version": "webgl2@2.50.0",
-      "data_src": "/file.riv",
-      "file_riv_status": 200,
-      "file_riv_bytes": 12189810,
-      "file_riv_etag": "\"e03a49660c7c05f0d8b0cb099ba7a8e2\"",
-      "poster_webp_status": 404,
-      "poster_webp_bytes": null,
-      "coop": "same-origin",
-      "coep": "require-corp",
-      "error": null,
-      "bundled": true,
-      "bundle_dir": "rive.site/haunted-ship-yo6fxr",
       "has_embed": false,
       "has_poster": false
     },
@@ -872,29 +822,29 @@
       "has_poster": false
     },
     {
-      "host": "humans-vs-zombies-w0jik6.rive.to",
-      "slug": "humans-vs-zombies-w0jik6",
-      "url": "https://humans-vs-zombies-w0jik6.rive.to/",
+      "host": "game-airplane-yy3501.rive.to",
+      "slug": "game-airplane-yy3501",
+      "url": "https://game-airplane-yy3501.rive.to/",
       "sources": [
-        "wayback_cdx"
+        "seed"
       ],
       "alive": true,
       "http_status": 200,
-      "title": "humans-vs-zombies",
-      "runtime_version": "webgl2@2.50.0",
+      "title": "game-airplane",
+      "runtime_version": "2.50.0",
       "data_src": "/file.riv",
       "file_riv_status": 200,
-      "file_riv_bytes": 3688830,
-      "file_riv_etag": "\"033849a19e34c8be168a4ecb0d6dc061\"",
-      "poster_webp_status": 404,
-      "poster_webp_bytes": null,
+      "file_riv_bytes": 3390444,
+      "file_riv_etag": "\"a6bcdae35192e87e819535889f7be803\"",
+      "poster_webp_status": 200,
+      "poster_webp_bytes": 13010,
       "coop": "same-origin",
       "coep": "require-corp",
       "error": null,
       "bundled": true,
-      "bundle_dir": "rive.site/humans-vs-zombies-w0jik6",
-      "has_embed": false,
-      "has_poster": false
+      "bundle_dir": "rive.site/game-airplane-yy3501",
+      "has_embed": true,
+      "has_poster": true
     },
     {
       "host": "prove-youre-human-i0ijdu.rive.to",
@@ -936,7 +886,7 @@
       "file_riv_status": 200,
       "file_riv_bytes": 3309755,
       "file_riv_etag": "\"3d8bd14009f2993d2fb22d27d8a2ba2d\"",
-      "poster_webp_status": 404,
+      "poster_webp_status": null,
       "poster_webp_bytes": null,
       "coop": "same-origin",
       "coep": "require-corp",
@@ -945,31 +895,6 @@
       "bundle_dir": "rive.site/the-hollow-board-0cuv77",
       "has_embed": false,
       "has_poster": false
-    },
-    {
-      "host": "game-airplane-yy3501.rive.to",
-      "slug": "game-airplane-yy3501",
-      "url": "https://game-airplane-yy3501.rive.to/",
-      "sources": [
-        "seed"
-      ],
-      "alive": true,
-      "http_status": 200,
-      "title": "game-airplane",
-      "runtime_version": "2.50.0",
-      "data_src": "/file.riv",
-      "file_riv_status": 200,
-      "file_riv_bytes": 3309053,
-      "file_riv_etag": "\"9ecb254f1c19c7856954cdab00cba8a8\"",
-      "poster_webp_status": 200,
-      "poster_webp_bytes": 13010,
-      "coop": "same-origin",
-      "coep": "require-corp",
-      "error": null,
-      "bundled": true,
-      "bundle_dir": "rive.site/game-airplane-yy3501",
-      "has_embed": true,
-      "has_poster": true
     },
     {
       "host": "lantern-hollow-7ak6qf.rive.to",
@@ -1086,7 +1011,7 @@
       "file_riv_status": 200,
       "file_riv_bytes": 2310460,
       "file_riv_etag": "\"a41ddd204862f0f9a3746e16cf2ba8c1\"",
-      "poster_webp_status": 404,
+      "poster_webp_status": null,
       "poster_webp_bytes": null,
       "coop": "same-origin",
       "coep": "require-corp",
@@ -1393,6 +1318,103 @@
       "coep": null,
       "error": null,
       "bundled": false
+    },
+    {
+      "host": "unlit-tqra9g.rive.to",
+      "slug": "unlit-tqra9g",
+      "url": "https://unlit-tqra9g.rive.to/",
+      "sources": [
+        "wayback_cdx"
+      ],
+      "alive": true,
+      "http_status": 200,
+      "title": "unlit",
+      "runtime_version": "webgl2@2.50.0",
+      "data_src": "/file.riv",
+      "file_riv_status": null,
+      "file_riv_bytes": null,
+      "file_riv_etag": null,
+      "poster_webp_status": 404,
+      "poster_webp_bytes": null,
+      "coop": "same-origin",
+      "coep": "require-corp",
+      "error": null,
+      "bundled": true,
+      "bundle_dir": "rive.site/unlit-tqra9g",
+      "has_embed": false,
+      "has_poster": false
+    },
+    {
+      "host": "haunted-ship-yo6fxr.rive.to",
+      "slug": "haunted-ship-yo6fxr",
+      "url": "https://haunted-ship-yo6fxr.rive.to/",
+      "sources": [
+        "wayback_cdx"
+      ],
+      "alive": false,
+      "http_status": 404,
+      "title": null,
+      "runtime_version": "webgl2@2.50.0",
+      "data_src": null,
+      "file_riv_status": 404,
+      "file_riv_bytes": null,
+      "file_riv_etag": null,
+      "poster_webp_status": 404,
+      "poster_webp_bytes": null,
+      "coop": null,
+      "coep": null,
+      "error": "HTTP 404",
+      "bundled": true,
+      "bundle_dir": "rive.site/haunted-ship-yo6fxr",
+      "has_embed": false,
+      "has_poster": false
+    },
+    {
+      "host": "humans-vs-zombies-w0jik6.rive.to",
+      "slug": "humans-vs-zombies-w0jik6",
+      "url": "https://humans-vs-zombies-w0jik6.rive.to/",
+      "sources": [
+        "wayback_cdx"
+      ],
+      "alive": false,
+      "http_status": 404,
+      "title": null,
+      "runtime_version": "webgl2@2.50.0",
+      "data_src": null,
+      "file_riv_status": 404,
+      "file_riv_bytes": null,
+      "file_riv_etag": null,
+      "poster_webp_status": 404,
+      "poster_webp_bytes": null,
+      "coop": null,
+      "coep": null,
+      "error": "HTTP 404",
+      "bundled": true,
+      "bundle_dir": "rive.site/humans-vs-zombies-w0jik6",
+      "has_embed": false,
+      "has_poster": false
+    },
+    {
+      "host": "player.rive.to",
+      "slug": "player",
+      "url": "https://player.rive.to/",
+      "sources": [
+        "rive_to_root",
+        "wayback_cdx"
+      ],
+      "alive": false,
+      "http_status": 404,
+      "title": null,
+      "runtime_version": null,
+      "data_src": null,
+      "file_riv_status": 404,
+      "file_riv_bytes": null,
+      "file_riv_etag": null,
+      "poster_webp_status": 404,
+      "poster_webp_bytes": null,
+      "coop": null,
+      "coep": null,
+      "error": "HTTP 404"
     }
   ]
 }

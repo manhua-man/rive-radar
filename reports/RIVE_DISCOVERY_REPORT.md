@@ -1,26 +1,26 @@
 # `*.rive.to` Ecosystem Discovery Report
 
-- **Generated (UTC)**: `2026-11-16T10:59:39Z`
+- **Generated (UTC)**: `2026-12-09T15:52:00Z`
 - **Proxy**: `http://127.0.0.1:17890`
-- **Total Unique Hosts Discovered**: `50`
-- **Alive Hosts (HTTP 2xx/3xx)**: `50`
-- **Hosts with `/file.riv` (HTTP 200)**: `49`
+- **Total Unique Hosts Discovered**: `51`
+- **Alive Hosts (HTTP 2xx/3xx)**: `48`
+- **Hosts with `/file.riv` (HTTP 200)**: `46`
 - **Bundled Offline Apps**: `49`
 
 ## 1. Public Source Query Results
 
 | Source | HTTP Status | Raw Matches | Unique `*.rive.to` Hosts | Notes |
 |---|---:|---:|---:|---|
-| `rive_to_root` | 200 | 1 | 1 | ok |
-| `urlscan.io` | 200 | 0 | 0 | ok |
-| `wayback_cdx` | 200 | 1128 | 48 | ok |
+| `rive_to_root` | 200 | 2 | 2 | ok |
+| `urlscan.io` | 200 | 1 | 0 | ok |
+| `wayback_cdx` | 200 | 1138 | 49 | ok |
 | `hn_algolia` | 200 | 31 | 0 | ok |
 | `rive_framer_search_index` | 200 | 279 | 0 | ok |
 | `rive_showcase` | 404 | 0 | 0 | HTTP 404 |
 | `rive_community` | 200 | 0 | 0 | ok |
 | `rive_marketplace` | 200 | 0 | 0 | ok |
 | `github_repositories` | 200 | 50 | 0 | ok |
-| `crt_sh` | 200 | 2 | 1 | ok |
+| `crt_sh` | - | 0 | 0 | HTTP Error 404: Not Found |
 
 ## 2. Discovered `*.rive.to` Hosts
 
@@ -37,13 +37,11 @@
 | `unlit-three-rooms-b1ia91.rive.to` | YES | 200 | unlit-three-rooms | `webgl2@2.50.0` | 19.75 MB | HTTP 404 | wayback_cdx |
 | `underground-survivors-jsetmq.rive.to` | YES | 200 | underground-survivors | `webgl2@2.50.0` | 19.66 MB | HTTP 404 | wayback_cdx |
 | `gulp-w27ryj.rive.to` | YES | 200 | gulp | `webgl2@2.50.0` | 18.19 MB | HTTP 404 | wayback_cdx |
-| `leaf-blower-i475um.rive.to` | YES | 200 | leaf-blower | `webgl2@2.50.0` | 17.32 MB | HTTP 404 | wayback_cdx |
-| `unlit-tqra9g.rive.to` | YES | 200 | unlit | `webgl2@2.50.0` | 15.65 MB | HTTP 404 | wayback_cdx |
+| `leaf-blower-i475um.rive.to` | YES | 200 | leaf-blower | `2.55.1` | 17.37 MB | 76.9 KB | wayback_cdx |
 | `f1menu-5ezvw1.rive.to` | YES | 200 | f1menu | `webgl2@2.50.0` | 15.13 MB | HTTP 404 | wayback_cdx |
 | `tyler-mills-portfolio-9tbkca.rive.to` | YES | 200 | tyler-mills-portfolio | `webgl2@2.50.0` | 15.07 MB | HTTP 404 | wayback_cdx |
 | `boooo-qxcc7h.rive.to` | YES | 200 | boooo | `webgl2@2.50.0` | 13.58 MB | HTTP 404 | wayback_cdx |
 | `batiment-c-qc5rzb.rive.to` | YES | 200 | batiment-c | `webgl2@2.50.0` | 11.77 MB | HTTP 404 | wayback_cdx |
-| `haunted-ship-yo6fxr.rive.to` | YES | 200 | haunted-ship | `webgl2@2.50.0` | 11.63 MB | HTTP 404 | wayback_cdx |
 | `last-signal-0317-owl7rr.rive.to` | YES | 200 | last-signal-0317 | `webgl2@2.50.0` | 10.07 MB | HTTP 404 | wayback_cdx |
 | `dead-still-ga8kvb.rive.to` | YES | 200 | dead-still | `webgl2@2.50.0` | 9.10 MB | HTTP 404 | wayback_cdx |
 | `evening-star-fmmxxp.rive.to` | YES | 200 | evening-star | `webgl2@2.50.0` | 8.92 MB | HTTP 404 | wayback_cdx |
@@ -55,15 +53,14 @@
 | `haunted-fps-nms8do.rive.to` | YES | 200 | haunted-fps | `webgl2@2.50.0` | 6.49 MB | HTTP 404 | wayback_cdx |
 | `boos-vigil-zq6sm4.rive.to` | YES | 200 | boos-vigil | `webgl2@2.50.0` | 5.94 MB | HTTP 404 | wayback_cdx |
 | `seance-la-medium-zi8hpf.rive.to` | YES | 200 | seance-la-medium | `webgl2@2.50.0` | 3.74 MB | HTTP 404 | wayback_cdx |
-| `humans-vs-zombies-w0jik6.rive.to` | YES | 200 | humans-vs-zombies | `webgl2@2.50.0` | 3.52 MB | HTTP 404 | wayback_cdx |
+| `game-airplane-yy3501.rive.to` | YES | 200 | game-airplane | `2.50.0` | 3.23 MB | 12.7 KB | seed |
 | `prove-youre-human-i0ijdu.rive.to` | YES | 200 | prove-youre-human | `webgl2@2.50.0` | 3.22 MB | HTTP 404 | wayback_cdx |
-| `the-hollow-board-0cuv77.rive.to` | YES | 200 | the-hollow-board | `webgl2-threads@2.50.0` | 3.16 MB | HTTP 404 | wayback_cdx |
-| `game-airplane-yy3501.rive.to` | YES | 200 | game-airplane | `2.50.0` | 3.16 MB | 12.7 KB | seed |
+| `the-hollow-board-0cuv77.rive.to` | YES | 200 | the-hollow-board | `webgl2-threads@2.50.0` | 3.16 MB | HTTP - | wayback_cdx |
 | `lantern-hollow-7ak6qf.rive.to` | YES | 200 | lantern-hollow | `webgl2@2.50.0` | 3.15 MB | HTTP 404 | wayback_cdx |
 | `ghostlight-4k3xt8.rive.to` | YES | 200 | ghostlight | `webgl2@2.50.0` | 3.00 MB | HTTP 404 | wayback_cdx |
 | `the-midnight-motel-hqhdkd.rive.to` | YES | 200 | the-midnight-motel | `webgl2@2.50.0` | 2.65 MB | HTTP 404 | wayback_cdx |
 | `haunted-coaster-qt41ao.rive.to` | YES | 200 | haunted-coaster | `webgl2@2.50.0` | 2.45 MB | HTTP 404 | wayback_cdx |
-| `start-halloween-odgwnd.rive.to` | YES | 200 | start-halloween | `webgl2@2.50.0` | 2.20 MB | HTTP 404 | wayback_cdx |
+| `start-halloween-odgwnd.rive.to` | YES | 200 | start-halloween | `webgl2@2.50.0` | 2.20 MB | HTTP - | wayback_cdx |
 | `phonos-vrstir.rive.to` | YES | 200 | phonos | `webgl2@2.50.0` | 1.80 MB | HTTP 404 | wayback_cdx |
 | `the-last-light-te5g2j.rive.to` | YES | 200 | the-last-light | `webgl2@2.50.0` | 1.20 MB | HTTP 404 | wayback_cdx |
 | `haunted-faydqu.rive.to` | YES | 200 | haunted | `webgl2@2.50.0` | 931.0 KB | HTTP 404 | wayback_cdx |
@@ -76,6 +73,10 @@
 | `ghost-customs-dxqzcp.rive.to` | YES | 200 | ghost-customs | `webgl2-threads@2.50.0` | 170.6 KB | HTTP 404 | wayback_cdx |
 | `orbit-u12bvr.rive.to` | YES | 200 | orbit | `webgl2@2.50.0` | 161.1 KB | HTTP 404 | wayback_cdx |
 | `uat.rive.to` | YES | 200 | Rive: agent-native 2D and 3D engine for games, apps, and UI | `-` | HTTP 404 | HTTP 404 | crt_sh, wayback_cdx |
+| `unlit-tqra9g.rive.to` | YES | 200 | unlit | `webgl2@2.50.0` | HTTP - | HTTP 404 | wayback_cdx |
+| `haunted-ship-yo6fxr.rive.to` | NO | 404 | - | `webgl2@2.50.0` | HTTP 404 | HTTP 404 | wayback_cdx |
+| `humans-vs-zombies-w0jik6.rive.to` | NO | 404 | - | `webgl2@2.50.0` | HTTP 404 | HTTP 404 | wayback_cdx |
+| `player.rive.to` | NO | 404 | - | `-` | HTTP 404 | HTTP 404 | rive_to_root, wayback_cdx |
 
 ## 3. Batch 1 Capture Candidates (Excluding Seed)
 
@@ -90,13 +91,11 @@
 - `https://unlit-three-rooms-b1ia91.rive.to/` — **unlit-three-rooms** (runtime `webgl2@2.50.0`, `/file.riv`: 19.75 MB)
 - `https://underground-survivors-jsetmq.rive.to/` — **underground-survivors** (runtime `webgl2@2.50.0`, `/file.riv`: 19.66 MB)
 - `https://gulp-w27ryj.rive.to/` — **gulp** (runtime `webgl2@2.50.0`, `/file.riv`: 18.19 MB)
-- `https://leaf-blower-i475um.rive.to/` — **leaf-blower** (runtime `webgl2@2.50.0`, `/file.riv`: 17.32 MB)
-- `https://unlit-tqra9g.rive.to/` — **unlit** (runtime `webgl2@2.50.0`, `/file.riv`: 15.65 MB)
+- `https://leaf-blower-i475um.rive.to/` — **leaf-blower** (runtime `2.55.1`, `/file.riv`: 17.37 MB)
 - `https://f1menu-5ezvw1.rive.to/` — **f1menu** (runtime `webgl2@2.50.0`, `/file.riv`: 15.13 MB)
 - `https://tyler-mills-portfolio-9tbkca.rive.to/` — **tyler-mills-portfolio** (runtime `webgl2@2.50.0`, `/file.riv`: 15.07 MB)
 - `https://boooo-qxcc7h.rive.to/` — **boooo** (runtime `webgl2@2.50.0`, `/file.riv`: 13.58 MB)
 - `https://batiment-c-qc5rzb.rive.to/` — **batiment-c** (runtime `webgl2@2.50.0`, `/file.riv`: 11.77 MB)
-- `https://haunted-ship-yo6fxr.rive.to/` — **haunted-ship** (runtime `webgl2@2.50.0`, `/file.riv`: 11.63 MB)
 - `https://last-signal-0317-owl7rr.rive.to/` — **last-signal-0317** (runtime `webgl2@2.50.0`, `/file.riv`: 10.07 MB)
 - `https://dead-still-ga8kvb.rive.to/` — **dead-still** (runtime `webgl2@2.50.0`, `/file.riv`: 9.10 MB)
 - `https://evening-star-fmmxxp.rive.to/` — **evening-star** (runtime `webgl2@2.50.0`, `/file.riv`: 8.92 MB)
@@ -108,7 +107,6 @@
 - `https://haunted-fps-nms8do.rive.to/` — **haunted-fps** (runtime `webgl2@2.50.0`, `/file.riv`: 6.49 MB)
 - `https://boos-vigil-zq6sm4.rive.to/` — **boos-vigil** (runtime `webgl2@2.50.0`, `/file.riv`: 5.94 MB)
 - `https://seance-la-medium-zi8hpf.rive.to/` — **seance-la-medium** (runtime `webgl2@2.50.0`, `/file.riv`: 3.74 MB)
-- `https://humans-vs-zombies-w0jik6.rive.to/` — **humans-vs-zombies** (runtime `webgl2@2.50.0`, `/file.riv`: 3.52 MB)
 - `https://prove-youre-human-i0ijdu.rive.to/` — **prove-youre-human** (runtime `webgl2@2.50.0`, `/file.riv`: 3.22 MB)
 - `https://the-hollow-board-0cuv77.rive.to/` — **the-hollow-board** (runtime `webgl2-threads@2.50.0`, `/file.riv`: 3.16 MB)
 - `https://lantern-hollow-7ak6qf.rive.to/` — **lantern-hollow** (runtime `webgl2@2.50.0`, `/file.riv`: 3.15 MB)
@@ -128,3 +126,4 @@
 - `https://ghost-customs-dxqzcp.rive.to/` — **ghost-customs** (runtime `webgl2-threads@2.50.0`, `/file.riv`: 170.6 KB)
 - `https://orbit-u12bvr.rive.to/` — **orbit** (runtime `webgl2@2.50.0`, `/file.riv`: 161.1 KB)
 - `https://uat.rive.to/` — **Rive: agent-native 2D and 3D engine for games, apps, and UI** (runtime `?`, `/file.riv`: -)
+- `https://unlit-tqra9g.rive.to/` — **unlit** (runtime `webgl2@2.50.0`, `/file.riv`: -)
