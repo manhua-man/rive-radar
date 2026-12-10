@@ -9,6 +9,8 @@ Discovery, deduplication, HTTP/asset liveness registry, and zero-internet offlin
 - `data/rive_catalog.json`: Structured JSON catalog of source yields, probed host records, and bundle status (`49/49` alive `/file.riv` hosts bundled).
 - `reports/RIVE_DISCOVERY_REPORT.md`: Human-readable discovery and liveness summary report.
 
+- `data/posts.jsonl`: Rive X-posts ledger (one JSON object per post, deduped by post id). Since 2026-12-10 it is fed **daily by the Grok Bot box sync** (`chatgpt-site-radar/ops/run_daily.sh` -> `tools/x_to_posts.py`, queries in `chatgpt-site-radar/ops/X_QUERIES.md`); the same sync commits only this file here. Migrated from `chatgpt-site-radar/data/rive_posts.jsonl`. Do not edit by hand. No ABCD tiers are defined for Rive. The scripts below are local tools and are not run by the box.
+
 ## Usage
 
 ### 1. Discover & Probe Live Hosts
